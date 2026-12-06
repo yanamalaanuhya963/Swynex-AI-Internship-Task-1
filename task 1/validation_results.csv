@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Provide reference answer,Use account settings to request a reset.,PASS,CASE-0001
+T02,Missing or empty input,Detect missing question and abstain,Missing question detected,PASS,Temporary test copy of CASE-0001
+T03,Constraint violation,case_id must be text,Invalid case_id type detected,PASS,Temporary type test based on data dictionary
